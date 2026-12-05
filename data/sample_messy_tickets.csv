@@ -1,0 +1,12 @@
+external_id,title,description,requester_name,requester_email,source,created_at,status
+T-1001,  Production API 500 outage  ,Checkout endpoint returning 500 error for all users since morning.,  Aarav Patel ,AARAV.PATEL@acme.com,web_form,2026-12-01 08:30:00,Open
+T-1002,,Customer was charged twice on UPI and needs an urgent refund immediately.,Priya Nair,priya@client.io,email,2026-12-02 10:00:00,open
+T-1003,Locked out after 2FA reset,User cannot login after phone change and is completely blocked.,Rohan Verma,rohan.verma@acme.com,csv,03/12/2026,new
+T-1004,Duplicate check test,Checkout endpoint returning 500 error for all users since morning.,Aarav Patel,aarav.patel@acme.com,web_form,2026-12-01 08:30:00,Open
+T-1001-DUP,Production API 500 outage,Checkout endpoint returning 500 error for all users since morning.,Aarav Patel,aarav.patel@acme.com,api,2026-12-01 08:31:00,Open
+T-1005,Dashboard export is slow,Exporting monthly invoice CSV takes 40 seconds and occasionally times out.,Sneha Rao,sneha@partner.org,portal,2026-12-04 14:20:00,in_progress
+T-1006,Requesting dark mode feature,Can we add a dark theme toggle in the settings page next quarter?,Kiran Das,invalid-email,portal,invalid-date-format,Open
+T-1007,Need SSO permission for new intern,Please grant read-only dashboard access and SSO permissions.,Meera Iyer,meera.iyer@acme.com,slack,2026-12-05 09:00:00,Open
+T-1008,Monthly GST invoice missing,December invoice PDF did not arrive in billing portal.,Vikram Singh,vikram@vendor.in,email,2026-12-03 11:15:00,Resolved
+T-1009,,,Empty Name,nobody@example.com,csv,,Open
+T-1010,Database sync failing intermittently,Nightly warehouse sync failed with connection timeout error.,Ananya Roy,ananya@datahub.co,webhook,2026-12-05 11:00:00,Open
